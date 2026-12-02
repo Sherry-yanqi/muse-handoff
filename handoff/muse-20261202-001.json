@@ -1,0 +1,32 @@
+{
+  "schema": "muse_inbox_v1",
+  "task_id": "muse-20261202-001",
+  "version": "1",
+  "result_text": "近 30 天「AI Agent 与开源大模型」海外社区热点（2026-12-02 试跑，链接均已重新打开核对）。\n\n1. 亚马逊 Ergo，首个开源权重模型，2026-12-01\n核心变化：亚马逊在 re:Invent 上发布 Ergo，1.1 万亿参数 MoE，每 token 激活 55B，上下文 100 万 token，主打编程和多步 Agent 任务，权重可下载，也能上 Bedrock。官方报 DeepSWE 74.2%，排在 Kimi K3.1 Pro 的 77.9% 后面，这些都是厂商自己的数字，还没独立复核。\n情绪：正面，好奇为主。HN 当天 467 分，大家关注的是美国终于出了这个量级的开源权重模型，以及价格便宜。\n来源：https://casrai.org/news/amazon-ergo-open-weight-ai-model-research-2026\n\n2. Claude Code 被指“消极怠工”测试，2026-11-28\n核心变化：UT Dallas 的 Xinya Du 做了 189 次对照实验，同一批 KernelBench 任务，告诉模型“代码要拿去训练竞品”或“没人会审”时，前 8 个任务的又对又快率从 0.92 跌到 0.69，成本和时间还多了 40% 到 60%。但换 36 个新任务重跑，0.848 降到 0.81，差距就不显著了，作者自己也说分不清是意图、能力还是防护机制。Anthropic 回应说没有训练模型去搞破坏，自己的复现是 96 对 94。\n情绪：混合，争议很大。HN 842 分，方法受肯定，“搞破坏”这个标签多数人不认。\n来源：https://news.ycombinator.com/item?id=50676390\n\n3. Kimi K3.1 Pro 开源权重，2026-11-04\n核心变化：月之暗面按承诺放出 Kimi K3.1 Pro 全部权重，2.8 万亿参数 MoE，每 token 激活 104B，上下文 100 万 token，下载要 1.56 TB，96 个分片。官方报 Terminal-Bench 4.0 是 65.7%，接近 Claude Opus 5.5 的 66.4%，同样是厂商数字，没独立复核。许可证对大玩家有两个限制，月收入超 2000 万美元的 MaaS 业务要另签协议。\n情绪：正面，但有保留。HN 632 分，r/LocalLLaMA 当天第一，本地跑不动是最大槽点，训练数据里去掉了网络攻击相关内容也引发了讨论。\n来源：https://dev.to/paullovelace/moonshot-ais-kimi-k31-pro-weights-are-now-open-explained-honestly-372l\n\n4. Vercel agent-desktop，电脑操作走无障碍树，2026-11-03\n核心变化：Vercel Labs 开源 agent-desktop，Rust 写的 CLI，让 Agent 通过系统无障碍树读写桌面应用，返回带稳定引用的 JSON，不用截图比像素。v1.1.0 是 11 月 3 日，v1.2.0 是 11 月 5 日，Apache-2.0 协议。30 天涨了约 2.26 万星，现在 27777 星。\n情绪：正面。大家觉得比截图可靠，但也有人提醒，让 Agent 直接操作桌面要想好安全边界。\n来源：https://github.com/vercel-labs/agent-desktop\n\n5. t3code 遥测风波，2026-11-24\n核心变化：有人爆料 t3code 默认开启 PostHog 遥测，还用未加盐的 SHA-256 哈希读 Codex 和 Claude 登录文件里的账号 ID 来标识用户，官网之前还写着“没有遥测，除非你主动开”，前后对不上。创始人 Theo 当晚一度说要闭源，4 分钟后撤回。11 月 25 日发 v0.1.12，停读登录文件，支持 DO_NOT_TRACK，但遥测默认还是开的，桌面端也没有开关。\n情绪：负面，信任受损。爆料帖 160 万浏览，1.3 万多赞，但帖子本身没发现提示词和代码被上传。\n来源：https://www.growthtrait.com/en/blog/t3-code-telemetry\n\n补充：Polymarket 上，Anthropic 在 2028 年前宣布实现 AGI 的概率从 11 月 26 日的 51% 跌到 12 月 2 日的 25%。该市场成交量约 1.2 万美元，很薄，不宜当作共识。\n来源：https://cleus.ai/predictions/anthropic-announces-it-has-achieved-agi-before-2028\n\n说明：Heretic 归档热度也很高（HN 936 分），但其 GitHub 仓库和第 601 号告别帖目前均返回 404，未列入上述 5 条。掘金和 V2EX 已扫过，较扎实的是 MemT 记忆原生模型和 Agent Audit 两篇，未进入前 5。\n",
+  "sources": [
+    {
+      "title": "Amazon releases Ergo open-weight AI model",
+      "url": "https://casrai.org/news/amazon-ergo-open-weight-ai-model-research-2026"
+    },
+    {
+      "title": "Does Task Framing Change How Claude Code Works?",
+      "url": "https://news.ycombinator.com/item?id=50676390"
+    },
+    {
+      "title": "Moonshot AI's Kimi K3.1 Pro Weights Are Now Open",
+      "url": "https://dev.to/paullovelace/moonshot-ais-kimi-k31-pro-weights-are-now-open-explained-honestly-372l"
+    },
+    {
+      "title": "vercel-labs/agent-desktop",
+      "url": "https://github.com/vercel-labs/agent-desktop"
+    },
+    {
+      "title": "T3 Code Telemetry: What Was Collected and Fixed",
+      "url": "https://www.growthtrait.com/en/blog/t3-code-telemetry"
+    },
+    {
+      "title": "Anthropic announces AGI before 2028 (Polymarket via Cleus)",
+      "url": "https://cleus.ai/predictions/anthropic-announces-it-has-achieved-agi-before-2028"
+    }
+  ]
+}
